@@ -1,0 +1,345 @@
+{
+  "hero/poster": {
+    "src": "/media/hero/poster",
+    "width": 2592,
+    "height": 1080,
+    "widths": [
+      828,
+      1280,
+      1920,
+      2592
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "hero/poster-mobile": {
+    "src": "/media/hero/poster-mobile",
+    "width": 608,
+    "height": 1080,
+    "widths": [
+      430,
+      608
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "work/dungeon": {
+    "src": "/media/work/dungeon",
+    "width": 2592,
+    "height": 1080,
+    "widths": [
+      640,
+      1024,
+      1600,
+      2400
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "work/church": {
+    "src": "/media/work/church",
+    "width": 2560,
+    "height": 1080,
+    "widths": [
+      640,
+      1024,
+      1600,
+      2400
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "work/school-hall": {
+    "src": "/media/work/school-hall",
+    "width": 1920,
+    "height": 1080,
+    "widths": [
+      640,
+      1024,
+      1600,
+      1920
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "work/theater": {
+    "src": "/media/work/theater",
+    "width": 1920,
+    "height": 830,
+    "widths": [
+      640,
+      1024,
+      1600,
+      1920
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "work/poolrooms": {
+    "src": "/media/work/poolrooms",
+    "width": 2120,
+    "height": 901,
+    "widths": [
+      640,
+      1024,
+      1600,
+      2120
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "asset/pipe-organ": {
+    "src": "/media/asset/pipe-organ",
+    "width": 968,
+    "height": 1232,
+    "widths": [
+      480,
+      800,
+      968
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "asset/turret-set": {
+    "src": "/media/asset/turret-set",
+    "width": 2560,
+    "height": 1440,
+    "widths": [
+      640,
+      1024,
+      1600,
+      2048
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "asset/gothic-chapel": {
+    "src": "/media/asset/gothic-chapel",
+    "width": 1400,
+    "height": 1400,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "asset/city-building-01": {
+    "src": "/media/asset/city-building-01",
+    "width": 1920,
+    "height": 1080,
+    "widths": [
+      640,
+      1024,
+      1600
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "asset/city-building-02": {
+    "src": "/media/asset/city-building-02",
+    "width": 1920,
+    "height": 1080,
+    "widths": [
+      640,
+      1024,
+      1600
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "game/omni-x": {
+    "src": "/media/game/omni-x",
+    "width": 768,
+    "height": 432,
+    "widths": [
+      480,
+      768
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "game/roblox-podcasts": {
+    "src": "/media/game/roblox-podcasts",
+    "width": 768,
+    "height": 432,
+    "widths": [
+      480,
+      768
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "game/whale-studio": {
+    "src": "/media/game/whale-studio",
+    "width": 1024,
+    "height": 434,
+    "widths": [
+      480,
+      768,
+      1024
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "game/244-studios": {
+    "src": "/media/game/244-studios",
+    "width": 640,
+    "height": 271,
+    "widths": [
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "game/crescent-moon": {
+    "src": "/media/game/crescent-moon",
+    "width": 764,
+    "height": 432,
+    "widths": [
+      480,
+      764
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "people/boulados": {
+    "src": "/media/people/boulados",
+    "width": 1254,
+    "height": 1254,
+    "widths": [
+      400,
+      800,
+      1254
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "people/henrique": {
+    "src": "/media/people/henrique",
+    "width": 800,
+    "height": 920,
+    "widths": [
+      400,
+      800
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "about/banner": {
+    "src": "/media/about/banner",
+    "width": 1500,
+    "height": 500,
+    "widths": [
+      750,
+      1500
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "brand/wordmark": {
+    "src": "/media/brand/wordmark",
+    "width": 926,
+    "height": 270,
+    "widths": [
+      240,
+      480,
+      926
+    ],
+    "formats": [
+      "webp"
+    ]
+  },
+  "brand/monogram": {
+    "src": "/media/brand/monogram",
+    "width": 1230,
+    "height": 1828,
+    "widths": [
+      64,
+      128,
+      256
+    ],
+    "formats": [
+      "webp"
+    ]
+  },
+  "nts/monogram": {
+    "src": "/media/nts/monogram",
+    "width": 2220,
+    "height": 1796,
+    "widths": [
+      160,
+      320,
+      640
+    ],
+    "formats": [
+      "webp"
+    ]
+  },
+  "nts/notorious": {
+    "src": "/media/nts/notorious",
+    "width": 2778,
+    "height": 610,
+    "widths": [
+      600,
+      1200
+    ],
+    "formats": [
+      "webp"
+    ]
+  },
+  "nts/workshop": {
+    "src": "/media/nts/workshop",
+    "width": 2778,
+    "height": 591,
+    "widths": [
+      600,
+      1200
+    ],
+    "formats": [
+      "webp"
+    ]
+  }
+}

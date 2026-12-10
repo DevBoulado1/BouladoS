@@ -1,0 +1,246 @@
+.hero {
+  --gx: 50%;
+  --gy: 50%;
+  position: relative;
+  min-height: max(640px, 100svh);
+  display: grid;
+  grid-template-rows: 1fr auto;
+  overflow: clip;
+  isolation: isolate;
+  background: #050403;
+}
+
+.media {
+  position: absolute;
+  inset: 0;
+  z-index: -5;
+  transform-origin: 50% 40%;
+  will-change: transform;
+}
+.media picture,
+.poster,
+.video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.poster,
+.video {
+  object-fit: cover;
+  object-position: 55% 50%;
+}
+.video {
+  opacity: 0;
+  transition: opacity 0.6s var(--ease-out);
+}
+.video[data-ready="true"] {
+  opacity: 1;
+}
+
+/* Legibilidade: escuro da esquerda/baixo, topo para o header, base funde com a página. */
+.shade {
+  position: absolute;
+  inset: 0;
+  z-index: -4;
+  background:
+    linear-gradient(to top, var(--bg) 0%, rgba(7, 8, 10, 0.55) 22%, transparent 45%),
+    linear-gradient(to bottom, rgba(7, 8, 10, 0.75) 0%, transparent 18%),
+    linear-gradient(100deg, rgba(7, 8, 10, 0.88) 0%, rgba(7, 8, 10, 0.55) 38%, rgba(7, 8, 10, 0.05) 70%);
+}
+@media (max-width: 767px) {
+  .shade {
+    background:
+      linear-gradient(to top, var(--bg) 0%, rgba(7, 8, 10, 0.8) 30%, rgba(7, 8, 10, 0.2) 60%, rgba(7, 8, 10, 0.5) 100%);
+  }
+}
+.dim {
+  position: absolute;
+  inset: 0;
+  z-index: -3;
+  background: var(--bg);
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Halo de "tocha" que segue o mouse */
+.glow {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  pointer-events: none;
+  background: radial-gradient(420px circle at var(--gx) var(--gy), rgba(255, 168, 92, 0.16), rgba(255, 140, 60, 0.05) 45%, transparent 70%);
+  mix-blend-mode: screen;
+  opacity: 0;
+  transition: opacity 0.6s var(--ease-out);
+}
+.hero[data-glow="on"] .glow {
+  opacity: 1;
+}
+
+.embers {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  animation: fadeIn 1.6s 0.2s var(--ease-out) both;
+}
+
+/* --- Conteúdo --- */
+.inner {
+  align-self: end;
+  padding-top: calc(var(--header-h) + 48px);
+  padding-bottom: clamp(32px, 6vh, 72px);
+  display: grid;
+  justify-items: start;
+  gap: var(--s-5);
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text);
+  animation: rise 0.9s 0.1s var(--ease-out) both;
+}
+.dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 4px rgba(0, 176, 241, 0.18), 0 0 18px var(--accent-glow);
+}
+
+.title {
+  display: grid;
+  gap: 0.1em;
+}
+.mask {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.08em;
+  margin-bottom: -0.08em;
+}
+/* Título estático de propósito: é o LCP (animações de entrada atrasam a métrica). */
+.name,
+.role {
+  display: block;
+}
+.name {
+  font-size: var(--fs-hero);
+  font-weight: 800;
+  line-height: 0.9;
+  letter-spacing: -0.045em;
+}
+.role {
+  font-size: var(--fs-h2);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  color: rgba(242, 244, 247, 0.92);
+}
+.role em {
+  font-size: 1.08em;
+}
+
+.line {
+  max-width: 44ch;
+  font-size: var(--fs-body-lg);
+  color: rgba(242, 244, 247, 0.78);
+  animation: rise 0.9s 0.45s var(--ease-out) both;
+}
+
+.ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-3);
+  margin-top: var(--s-2);
+  animation: rise 0.9s 0.55s var(--ease-out) both;
+}
+@media (max-width: 479px) {
+  .ctas {
+    width: 100%;
+  }
+  .ctas > * {
+    flex: 1 1 100%;
+  }
+}
+
+/* --- Barra inferior --- */
+.bottom {
+  display: flex;
+  align-items: center;
+  gap: var(--s-5);
+  padding-bottom: clamp(20px, 3vh, 32px);
+  animation: fadeIn 1s 0.8s var(--ease-out) both;
+}
+.caption {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-right: auto;
+}
+.captionLine {
+  width: 28px;
+  height: 1px;
+  background: var(--warm);
+}
+.scroll {
+  display: none;
+  align-items: center;
+  gap: 10px;
+}
+.scrollBar {
+  position: relative;
+  width: 1px;
+  height: 36px;
+  background: var(--line-strong);
+  overflow: hidden;
+}
+.scrollBar::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--accent);
+  animation: scrollCue 2.2s var(--ease-out) infinite;
+}
+@media (min-width: 768px) {
+  .scroll {
+    display: inline-flex;
+  }
+}
+.pause {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid var(--line-strong);
+  background: rgba(7, 8, 10, 0.45);
+  backdrop-filter: blur(8px);
+  color: var(--text);
+  transition: border-color 0.2s;
+}
+.pause:hover {
+  border-color: var(--accent);
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 16px, 0);
+  }
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes scrollCue {
+  0% {
+    transform: translateY(-100%);
+  }
+  60%,
+  100% {
+    transform: translateY(100%);
+  }
+}

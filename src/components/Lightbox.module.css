@@ -1,0 +1,105 @@
+.dialog {
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: rgba(5, 6, 8, 0.94);
+  color: var(--text);
+  overscroll-behavior: contain;
+}
+.dialog::backdrop {
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(6px);
+}
+.dialog[open] {
+  animation: fade 0.35s var(--ease-out);
+}
+
+.inner {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: var(--s-4);
+  height: 100%;
+  padding: max(16px, env(safe-area-inset-top)) var(--gutter) max(16px, env(safe-area-inset-bottom));
+}
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.stage {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  gap: var(--s-4);
+  min-height: 0;
+  touch-action: pan-y;
+}
+.media {
+  display: grid;
+  place-items: center;
+  min-height: 0;
+  animation: fade 0.4s var(--ease-out);
+}
+.media picture {
+  display: contents;
+}
+.player {
+  max-width: min(100%, 1600px);
+  /* Cabe sempre na tela: topo (64) + legenda e navegação (~150) */
+  max-height: calc(100svh - 230px);
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: var(--radius-lg);
+  background: var(--bg-elev);
+}
+video.player {
+  width: 100%;
+}
+.contain .player {
+  padding: clamp(8px, 2vw, 32px);
+}
+
+.caption {
+  display: grid;
+  gap: 4px;
+  justify-items: center;
+  text-align: center;
+}
+.title {
+  font-family: var(--font-display);
+  font-size: var(--fs-h3);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: var(--s-3);
+}
+.icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1px solid var(--line-strong);
+  background: var(--bg-elev);
+  transition:
+    border-color 0.2s,
+    background-color 0.2s;
+}
+.icon:hover {
+  border-color: var(--accent);
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
